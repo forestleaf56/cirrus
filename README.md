@@ -1,4 +1,4 @@
-# Cirrus Linux
+# Cirrus OS
 
 A mobile-friendly Linux-style desktop OS that runs entirely in the browser, packaged as a single file: `index.html`.
 
